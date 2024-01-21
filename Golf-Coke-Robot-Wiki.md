@@ -48,7 +48,7 @@ Learning
 * How to program joysticks to control the robot
 <hr>
 <h2>
-Contributions
+👨🏽‍💻 Contributions
 </h2>
 
 <h3>
