@@ -9,6 +9,7 @@ This project was realized at the 2nd edition of the Forge McGill hackathon (2024
 Members of the team: Jules Delabrousse, Karl Bridi, Walid Aissa and Zakaria Benhssein.
 </h3>
 <br>
+<hr>
 <h3>
 Main inspiration
 </h3>
