@@ -15,7 +15,10 @@ Our inspiration for the Golf Coke Robot (GCK) was a blend of a Golf cart and Gol
 <h3>
 Functionalities
 </h3>
-The GCK has 3 main functionalities: 1- It can be driven using a left Joystick (in all directions) 2- The Club can be charged with different levels of power to control the Golf ball's trajectory 3- The front can also be used to ram the golf ball as a last resource for tight spots
+The GCK has 3 main functionalities: <br>
+1- It can be driven using a left Joystick (in all directions) <br>
+2- The Club can be charged with different levels of power to control the Golf ball's trajectory <br>
+3- The front can also be used to ram the golf ball as a last resource for tight spots
 <br>
 <h3>
 Building the GCK
@@ -25,9 +28,9 @@ The Hardware of the GCK was built using an Arduino Uno board, a bread board for 
 <h3>
 Challenges and overcoming them
 </h3>
-* We had to balance the power meticulously between the different motors and i/o devices.
-* Calibrating the Golf Club
-* Wiring correctly the different analog and digital i/o devices correctly in a functioning circuit with the Arduino control board
+* We had to balance the power meticulously between the different motors and i/o devices.<br>
+* Calibrating the Golf Club<br>
+* Wiring correctly the different analog and digital i/o devices correctly in a functioning circuit with the Arduino control board<br>
 * The integration testing with the given controller joysticks and managing to rectify discrepancies with our own software implementation.
 <br>
 <h3>
@@ -38,6 +41,6 @@ The GCK manages to complete the easy golf courses with a Hole-in-One, and it can
 <h3>
 Learning
 </h3>
-* Coding in Arduino!
-* Forming functioning logical circuits
+* Coding in Arduino!<br>
+* Forming functioning logical circuits<br>
 * How to program joysticks to control the robot
