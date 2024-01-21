@@ -1,5 +1,5 @@
 <h2>
-Welcome to the Golf Coke Robot wiki! 
+🏌🏻 Welcome to the Golf Coke Robot (GCR) wiki! 🏌🏻
 </h2>
 
 <h3>
