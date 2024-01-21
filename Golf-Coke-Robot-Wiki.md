@@ -46,7 +46,7 @@ Learning
 * Coding in Arduino!<br>
 * Forming functioning logical circuits<br>
 * How to program joysticks to control the robot
-
+<hr>
 <h2>
 Contributions
 </h2>
